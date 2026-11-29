@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "6af7f12",
-      "subject": "Merge small-fixes-29: the public demo's first page for its readers, and the editor's source maps out of the bundle (small-fixes round 29)",
-      "date": "2026-11-27T03:15:34+01:00"
+      "sha": "06f203c",
+      "subject": "Merge demo-app-p9: the public demo is the app itself (asm-042 Phase 9)",
+      "date": "2026-11-29T00:33:12+01:00"
     },
     {
-      "sha": "c8e30ef",
-      "subject": "specs, rules, docs: small-fixes-29 — the record",
-      "date": "2026-11-27T02:28:36+01:00"
+      "sha": "adaf1cd",
+      "subject": "Merge demo-app-p8: the engine in the browser answers what the server answers (asm-042 Phase 8)",
+      "date": "2026-11-29T00:33:03+01:00"
     },
     {
-      "sha": "779190a",
-      "subject": "build(web): source maps out of the bundle (small-fixes-29 (cxxi))",
-      "date": "2026-11-27T02:28:01+01:00"
+      "sha": "283cdef",
+      "subject": "record: the browser engine and the app's give the same run after the lane fix",
+      "date": "2026-11-28T22:48:59+01:00"
     }
   ]
 }
