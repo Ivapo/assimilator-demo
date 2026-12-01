@@ -1,0 +1,29 @@
+schema_version: 1
+metadata:
+  name: "Bike Lane Test"
+  coordinate_system: metric
+
+nodes:
+  - id: N1
+    point: [0.0, 0.0]
+    type: endpoint
+  - id: N2
+    point: [500.0, 0.0]
+    type: endpoint
+
+links:
+  - id: L1
+    from_node: N1
+    to_node: N2
+    geometry: [[0.0, 0.0], [500.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 1.5
+        speed_limit: 8.33
+        allowed_classes: [bike]
+
+junctions: []

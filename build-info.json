@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "06f203c",
-      "subject": "Merge demo-app-p9: the public demo is the app itself (asm-042 Phase 9)",
-      "date": "2026-11-29T00:33:12+01:00"
+      "sha": "fe2b98c",
+      "subject": "Merge demo-app-p10: all twelve examples in the public demo, and no street map in it (asm-042 Phase 10)",
+      "date": "2026-12-01T01:07:42+01:00"
     },
     {
-      "sha": "adaf1cd",
-      "subject": "Merge demo-app-p8: the engine in the browser answers what the server answers (asm-042 Phase 8)",
-      "date": "2026-11-29T00:33:03+01:00"
+      "sha": "43d8eff",
+      "subject": "spec: asm-042 Phase 10 shipped; the build's record and close-out",
+      "date": "2026-12-01T00:46:58+01:00"
     },
     {
-      "sha": "283cdef",
-      "subject": "record: the browser engine and the app's give the same run after the lane fix",
-      "date": "2026-11-28T22:48:59+01:00"
+      "sha": "6e2c980",
+      "subject": "demo: the Examples menu scrolls, and a shorter page description (asm-042 Phase 10)",
+      "date": "2026-11-30T23:47:52+01:00"
     }
   ]
 }

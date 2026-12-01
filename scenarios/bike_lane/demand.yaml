@@ -1,0 +1,13 @@
+schema_version: 1
+flows:
+  - od: { origin: N1, destination: N2 }
+    rate: 600
+    class: car
+    window: { start: 0, end: 120 }
+    distribution: deterministic
+
+  - od: { origin: N1, destination: N2 }
+    rate: 300
+    class: bike
+    window: { start: 0, end: 120 }
+    distribution: deterministic

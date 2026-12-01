@@ -1,0 +1,19 @@
+schema_version: 1
+flows:
+  - od: { origin: N10, destination: N13 }
+    rate: 700
+    class: car
+    window: { start: 0, end: 150 }
+    distribution: deterministic
+    route_choice: shortest
+  - od: { origin: N12, destination: N13 }
+    rate: 450
+    class: car
+    window: { start: 0, end: 150 }
+    distribution: deterministic
+    route_choice: shortest
+
+stochastic:
+  speed_variation: 0
+  headway_variation: 0
+  reaction_time_variation: 0

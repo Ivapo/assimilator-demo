@@ -1,0 +1,120 @@
+schema_version: 1
+metadata:
+  name: Editor Network
+  coordinate_system: metric
+  z_enabled: false
+nodes:
+  - id: N10
+    point: [0, 0]
+    type: endpoint
+  - id: N11
+    point: [100, -0.0]
+    type: junction
+  - id: N12
+    point: [0, -100]
+    type: endpoint
+  - id: N13
+    point: [200, -0.0]
+    type: endpoint
+links:
+  - id: L1
+    from_node: N10
+    to_node: N11
+    geometry:
+      - - 0
+        - 0
+      - - 100
+        - -0.0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 33.33
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 33.33
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L2
+    from_node: N11
+    to_node: N13
+    geometry:
+      - - 100
+        - -0.0
+      - - 200
+        - -0.0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 33.33
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 33.33
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L3
+    from_node: N12
+    to_node: N11
+    geometry:
+      - - 0
+        - -100
+      - - 100
+        - -0.0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 33.33
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 33.33
+        allowed_classes: []
+    median_gap: 0.5
+junctions:
+  - node_id: N11
+    control: unsignalized
+    rule: priority
+    movements:
+      - id: M_L1_L2
+        from_link: L1
+        to_link: L2
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+        priority: major
+      - id: M_L3_L2
+        from_link: L3
+        to_link: L2
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: right
+        lane_mapping:
+          - from: 1
+            to: 1
+          - from: 0
+            to: 0
+        priority: minor
+        yields_to:
+          - M_L1_L2
+    conflict_pairs:
+      - - M_L1_L2
+        - M_L3_L2
+    geometry:
+      setback: 5
+    gap_acceptance:
+      critical_gap: 4.5
+      follow_up_time: 2.5

@@ -1,0 +1,40 @@
+schema_version: 1
+# Demand for 4-way unsignalized intersection: 200 veh/h per approach
+
+flows:
+  # W -> E
+  - od: { origin: W, destination: E }
+    rate: 200
+    class: car
+    window: { start: 0, end: 120 }
+    distribution: deterministic
+    route_choice: shortest
+
+  # E -> W
+  - od: { origin: E, destination: W }
+    rate: 200
+    class: car
+    window: { start: 0, end: 120 }
+    distribution: deterministic
+    route_choice: shortest
+
+  # N -> S
+  - od: { origin: N, destination: S }
+    rate: 200
+    class: car
+    window: { start: 0, end: 120 }
+    distribution: deterministic
+    route_choice: shortest
+
+  # S -> N
+  - od: { origin: S, destination: N }
+    rate: 200
+    class: car
+    window: { start: 0, end: 120 }
+    distribution: deterministic
+    route_choice: shortest
+
+stochastic:
+  speed_variation: 0.1
+  headway_variation: 0.0
+  reaction_time_variation: 0.0

@@ -1,0 +1,64 @@
+schema_version: 1
+# =============================================================================
+# Demand Configuration — Complete Reference
+# =============================================================================
+# Flow-based demand and stochastic variation.
+# Vehicle classes are defined in project.yaml.
+
+flows:
+  # --- Main flow: east-west with time-varying profile ---
+  - id: n1_n5_ramp_up
+    od: { origin: N1, destination: N5 }
+    rate: 600                                # vehicles/hour (ramp-up)
+    class: car
+    window: { start: 0, end: 120 }
+    distribution: poisson
+    route_choice: shortest
+
+  - id: n1_n5_peak
+    od: { origin: N1, destination: N5 }
+    rate: 1200                               # peak hour
+    class: car
+    window: { start: 120, end: 360 }
+    distribution: poisson
+    route_choice: shortest
+
+  - id: n1_n5_ramp_down
+    od: { origin: N1, destination: N5 }
+    rate: 600                                # ramp-down
+    class: car
+    window: { start: 360, end: 600 }
+    distribution: poisson
+    route_choice: shortest
+
+  # --- Reverse flow ---
+  - id: n5_n1
+    od: { origin: N5, destination: N1 }
+    rate: 800
+    class: car
+    window: { start: 0, end: 600 }
+    distribution: poisson
+
+  # --- Cross traffic (deterministic arrivals) ---
+  # Enters from the north and turns left at J1 onto the main road (L_north →
+  # L2 → L3). J1 has no north-south through movement, so N3 → N4 has no route.
+  - id: n3_n5
+    od: { origin: N3, destination: N5 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 600 }
+    distribution: deterministic
+
+  # --- Truck traffic (shifted exponential) ---
+  - id: n1_n5_truck
+    od: { origin: N1, destination: N5 }
+    rate: 200
+    class: truck
+    window: { start: 60, end: 540 }
+    distribution: shifted_exponential
+    min_headway: 4.0
+
+stochastic:
+  speed_variation: 0.1
+  headway_variation: 0.1
+  reaction_time_variation: 0.05

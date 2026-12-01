@@ -1,0 +1,96 @@
+schema_version: 1
+metadata:
+  name: "T-Junction Merge Conflict Test"
+  coordinate_system: metric
+
+nodes:
+  - id: J
+    point: [0.0, 0.0]
+    type: junction
+  - id: W
+    point: [-200.0, 0.0]
+    type: endpoint
+  - id: E
+    point: [200.0, 0.0]
+    type: endpoint
+  - id: S
+    point: [0.0, -200.0]
+    type: endpoint
+
+links:
+  - id: L_W_J
+    from_node: W
+    to_node: J
+    geometry: [[-200, 0], [0, 0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 15.0
+
+  - id: L_J_E
+    from_node: J
+    to_node: E
+    geometry: [[0, 0], [200, 0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 15.0
+
+  - id: L_S_J
+    from_node: S
+    to_node: J
+    geometry: [[0, -200], [0, 0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 15.0
+
+  - id: L_J_W
+    from_node: J
+    to_node: W
+    geometry: [[0, 0], [-200, 0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 15.0
+
+junctions:
+  - node_id: J
+    control: unsignalized
+    rule: priority
+    movements:
+      - id: W_thru
+        from_link: L_W_J
+        to_link: L_J_E
+        from_lanes: [0]
+        to_lanes: [0]
+        type: through
+        priority: major
+        lane_mapping:
+          - from: 0
+            to: 0
+
+      - id: S_left
+        from_link: L_S_J
+        to_link: L_J_E
+        from_lanes: [0]
+        to_lanes: [0]
+        type: left
+        priority: minor
+        yields_to: [W_thru]
+        lane_mapping:
+          - from: 0
+            to: 0
+
+      - id: S_right
+        from_link: L_S_J
+        to_link: L_J_W
+        from_lanes: [0]
+        to_lanes: [0]
+        type: right
+        priority: minor
+        yields_to: [W_thru]
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []

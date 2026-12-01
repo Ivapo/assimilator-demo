@@ -1,0 +1,152 @@
+schema_version: 1
+# 4-way unsignalized intersection with priority-right rule
+#
+#                  N
+#                  ^
+#                  |
+#            L_N_J (300m)
+#                  |
+# W --L_W_J(300m)-> J --L_J_E(300m)-> E
+#                  ^
+#                  |
+#            L_S_J (300m)
+#                  |
+#                  S
+#
+# Also includes departure links: J→W, J→N, J→S for opposing movements.
+# All single-lane, 50 km/h (13.89 m/s).
+
+metadata:
+  name: "4-Way Uncontrolled Intersection"
+  author: "Assimilator Team"
+  coordinate_system: metric
+  z_enabled: false
+
+nodes:
+  - id: W
+    point: [-300.0, 0.0]
+    type: endpoint
+
+  - id: E
+    point: [300.0, 0.0]
+    type: endpoint
+
+  - id: N
+    point: [0.0, 300.0]
+    type: endpoint
+
+  - id: S
+    point: [0.0, -300.0]
+    type: endpoint
+
+  - id: J
+    point: [0.0, 0.0]
+    type: junction
+
+links:
+  # Approach links (toward junction)
+  - id: L_W_J
+    from_node: W
+    to_node: J
+    geometry: [[-300.0, 0.0], [0.0, 0.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  - id: L_E_J
+    from_node: E
+    to_node: J
+    geometry: [[300.0, 0.0], [0.0, 0.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  - id: L_N_J
+    from_node: N
+    to_node: J
+    geometry: [[0.0, 300.0], [0.0, 0.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  - id: L_S_J
+    from_node: S
+    to_node: J
+    geometry: [[0.0, -300.0], [0.0, 0.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  # Departure links (away from junction)
+  - id: L_J_E
+    from_node: J
+    to_node: E
+    geometry: [[0.0, 0.0], [300.0, 0.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  - id: L_J_W
+    from_node: J
+    to_node: W
+    geometry: [[0.0, 0.0], [-300.0, 0.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  - id: L_J_N
+    from_node: J
+    to_node: N
+    geometry: [[0.0, 0.0], [0.0, 300.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+  - id: L_J_S
+    from_node: J
+    to_node: S
+    geometry: [[0.0, 0.0], [0.0, -300.0]]
+    lanes:
+      - { id: 0, width: 3.5, speed_limit: 13.89 }
+
+junctions:
+  - node_id: J
+    control: unsignalized
+    rule: priority_right
+    stop_time: 2.0
+    movements:
+      # W→E through
+      - id: M_W_E
+        from_link: L_W_J
+        to_link: L_J_E
+        from_lanes: [0]
+        to_lanes: [0]
+        type: through
+
+      # E→W through
+      - id: M_E_W
+        from_link: L_E_J
+        to_link: L_J_W
+        from_lanes: [0]
+        to_lanes: [0]
+        type: through
+
+      # N→S through
+      - id: M_N_S
+        from_link: L_N_J
+        to_link: L_J_S
+        from_lanes: [0]
+        to_lanes: [0]
+        type: through
+
+      # S→N through
+      - id: M_S_N
+        from_link: L_S_J
+        to_link: L_J_N
+        from_lanes: [0]
+        to_lanes: [0]
+        type: through
+
+    conflict_pairs:
+      - [M_W_E, M_N_S]
+      - [M_W_E, M_S_N]
+      - [M_E_W, M_N_S]
+      - [M_E_W, M_S_N]
+
+    gap_acceptance:
+      critical_gap: 4.5
+      follow_up_time: 2.5
+      critical_gap_variation: 0.3

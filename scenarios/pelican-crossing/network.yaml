@@ -1,0 +1,82 @@
+schema_version: 1
+metadata:
+  name: "Pelican Crossing"
+  coordinate_system: metric
+
+nodes:
+  - id: A
+    point: [0.0, 0.0]
+    type: endpoint
+  - id: J
+    point: [400.0, 0.0]
+    type: junction
+  - id: B
+    point: [600.0, 0.0]
+    type: endpoint
+  # Cross-street so the junction has a valid 2-phase signal.
+  - id: S
+    point: [400.0, -150.0]
+    type: endpoint
+
+links:
+  - id: L_AJ
+    from_node: A
+    to_node: J
+    geometry: [[0.0, 0.0], [400.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+  - id: L_JB
+    from_node: J
+    to_node: B
+    geometry: [[400.0, 0.0], [600.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+  - id: L_SJ
+    from_node: S
+    to_node: J
+    geometry: [[400.0, -150.0], [400.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+
+junctions:
+  - node_id: J
+    control: signal
+    geometry:
+      setback: 5.0
+    movements:
+      - id: M_AB
+        from_link: L_AJ
+        to_link: L_JB
+        from_lanes: [0]
+        to_lanes: [0]
+        type: through
+    signal_plan:
+      cycle_time: 55.0                       # = 25 + 3 + 2 + 20 + 3 + 2
+      offset: 0.0
+      phases:
+        - id: P1
+          duration: 25.0
+          green_movements: [M_AB]
+          amber_time: 3.0
+          all_red_time: 2.0
+        - id: P_PED
+          duration: 20.0
+          green_movements: []
+          amber_time: 3.0
+          all_red_time: 2.0
+
+# Midblock pelican crossing at 200m with Poisson pedestrian arrivals.
+crossings:
+  - id: X_PELICAN
+    links:
+      - link: L_AJ
+        position: 200.0
+    width: 3.0
+    detection_range: 40.0
+    pedestrian_rate: 120.0

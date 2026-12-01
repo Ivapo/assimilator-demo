@@ -1,0 +1,43 @@
+schema_version: 1
+flows:
+  - od: { origin: W0, destination: E0 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 300 }
+    distribution: deterministic
+    route_choice: shortest
+  - od: { origin: W1, destination: E1 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 300 }
+    distribution: deterministic
+    route_choice: shortest
+  - od: { origin: W2, destination: E2 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 300 }
+    distribution: deterministic
+    route_choice: shortest
+  - od: { origin: S0, destination: N0 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 300 }
+    distribution: deterministic
+    route_choice: shortest
+  - od: { origin: S1, destination: N1 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 300 }
+    distribution: deterministic
+    route_choice: shortest
+  - od: { origin: S2, destination: N2 }
+    rate: 400
+    class: car
+    window: { start: 0, end: 300 }
+    distribution: deterministic
+    route_choice: shortest
+
+stochastic:
+  speed_variation: 0
+  headway_variation: 0
+  reaction_time_variation: 0

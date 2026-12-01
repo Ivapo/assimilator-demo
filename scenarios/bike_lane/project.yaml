@@ -1,0 +1,54 @@
+schema_version: 1
+metadata:
+  name: "Bike Lane Test"
+  description: "A 500 m street with a bike lane beside the traffic lane: 600 cars and 300 bikes an hour."
+
+vehicle_classes:
+  - id: car
+    length: 4.5
+    min_gap: 2.0
+    max_speed: 13.89
+    max_acceleration: 3.0
+    max_deceleration: -6.0
+    car_following_model: idm
+    lane_changing_model: lmrs
+    reaction_time: 1.0
+    model_params:
+      idm:
+        desired_speed: 13.89
+        time_headway: 1.5
+        s0: 2.0
+        a: 1.5
+        b: 2.0
+        delta: 4
+
+  - id: bike
+    length: 1.8
+    min_gap: 1.0
+    max_speed: 8.33
+    max_acceleration: 1.5
+    max_deceleration: -3.0
+    car_following_model: idm
+    lane_changing_model: lmrs
+    reaction_time: 0.5
+    crossing_speed: 4.0
+    yields_to_crossings: false
+    model_params:
+      idm:
+        desired_speed: 8.33
+        time_headway: 1.0
+        s0: 1.0
+        a: 1.5
+        b: 2.0
+        delta: 4
+
+simulation:
+  duration: 30.0
+  timestep: 0.1
+  warm_up: 0.0
+  random_seed: 42
+
+scenarios:
+  baseline:
+    network: network.yaml
+    demand: demand.yaml

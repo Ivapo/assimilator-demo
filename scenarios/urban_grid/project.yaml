@@ -1,0 +1,26 @@
+schema_version: 1
+metadata:
+  name: "Urban Grid"
+  description: "Nine signalised junctions in a 3 by 3 grid, 300 m apart: 400 cars an hour along each of the six streets."
+
+vehicle_classes:
+  - id: car
+    length: 4.5
+    min_gap: 2
+    max_speed: 16.67
+    max_acceleration: 3
+    max_deceleration: -6
+    car_following_model: idm
+    lane_changing_model: lmrs
+    reaction_time: 0
+
+simulation:
+  duration: 300
+  timestep: 0.1
+  warm_up: 30
+  random_seed: 42
+
+scenarios:
+  baseline:
+    network: network.yaml
+    demand: demand.yaml

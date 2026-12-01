@@ -1,0 +1,2732 @@
+schema_version: 1
+metadata:
+  name: Editor Network
+  coordinate_system: metric
+  z_enabled: false
+nodes:
+  - id: J00
+    point: [0, 600]
+    type: junction
+  - id: J01
+    point: [300, 600]
+    type: junction
+  - id: J02
+    point: [600, 600]
+    type: junction
+  - id: J10
+    point: [0, 300]
+    type: junction
+  - id: J11
+    point: [300, 300]
+    type: junction
+  - id: J12
+    point: [600, 300]
+    type: junction
+  - id: J20
+    point: [0, 0]
+    type: junction
+  - id: J21
+    point: [300, 0]
+    type: junction
+  - id: J22
+    point: [600, 0]
+    type: junction
+  - id: W0
+    point: [-300, 600]
+    type: endpoint
+  - id: W1
+    point: [-300, 300]
+    type: endpoint
+  - id: W2
+    point: [-300, 0]
+    type: endpoint
+  - id: E0
+    point: [900, 600]
+    type: endpoint
+  - id: E1
+    point: [900, 300]
+    type: endpoint
+  - id: E2
+    point: [900, 0]
+    type: endpoint
+  - id: S0
+    point: [0, -300]
+    type: endpoint
+  - id: S1
+    point: [300, -300]
+    type: endpoint
+  - id: S2
+    point: [600, -300]
+    type: endpoint
+  - id: N0
+    point: [0, 900]
+    type: endpoint
+  - id: N1
+    point: [300, 900]
+    type: endpoint
+  - id: N2
+    point: [600, 900]
+    type: endpoint
+links:
+  - id: L_W0_J00
+    from_node: W0
+    to_node: J00
+    geometry:
+      - - -300
+        - 600
+      - - 0
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J00_W0
+    from_node: J00
+    to_node: W0
+    geometry:
+      - - 0
+        - 600
+      - - -300
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J00_J01
+    from_node: J00
+    to_node: J01
+    geometry:
+      - - 0
+        - 600
+      - - 300
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J01_J00
+    from_node: J01
+    to_node: J00
+    geometry:
+      - - 300
+        - 600
+      - - 0
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J01_J02
+    from_node: J01
+    to_node: J02
+    geometry:
+      - - 300
+        - 600
+      - - 600
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J02_J01
+    from_node: J02
+    to_node: J01
+    geometry:
+      - - 600
+        - 600
+      - - 300
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J02_E0
+    from_node: J02
+    to_node: E0
+    geometry:
+      - - 600
+        - 600
+      - - 900
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_E0_J02
+    from_node: E0
+    to_node: J02
+    geometry:
+      - - 900
+        - 600
+      - - 600
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_W1_J10
+    from_node: W1
+    to_node: J10
+    geometry:
+      - - -300
+        - 300
+      - - 0
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J10_W1
+    from_node: J10
+    to_node: W1
+    geometry:
+      - - 0
+        - 300
+      - - -300
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J10_J11
+    from_node: J10
+    to_node: J11
+    geometry:
+      - - 0
+        - 300
+      - - 300
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J11_J10
+    from_node: J11
+    to_node: J10
+    geometry:
+      - - 300
+        - 300
+      - - 0
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J11_J12
+    from_node: J11
+    to_node: J12
+    geometry:
+      - - 300
+        - 300
+      - - 600
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J12_J11
+    from_node: J12
+    to_node: J11
+    geometry:
+      - - 600
+        - 300
+      - - 300
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J12_E1
+    from_node: J12
+    to_node: E1
+    geometry:
+      - - 600
+        - 300
+      - - 900
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_E1_J12
+    from_node: E1
+    to_node: J12
+    geometry:
+      - - 900
+        - 300
+      - - 600
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_W2_J20
+    from_node: W2
+    to_node: J20
+    geometry:
+      - - -300
+        - 0
+      - - 0
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J20_W2
+    from_node: J20
+    to_node: W2
+    geometry:
+      - - 0
+        - 0
+      - - -300
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J20_J21
+    from_node: J20
+    to_node: J21
+    geometry:
+      - - 0
+        - 0
+      - - 300
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J21_J20
+    from_node: J21
+    to_node: J20
+    geometry:
+      - - 300
+        - 0
+      - - 0
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J21_J22
+    from_node: J21
+    to_node: J22
+    geometry:
+      - - 300
+        - 0
+      - - 600
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J22_J21
+    from_node: J22
+    to_node: J21
+    geometry:
+      - - 600
+        - 0
+      - - 300
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J22_E2
+    from_node: J22
+    to_node: E2
+    geometry:
+      - - 600
+        - 0
+      - - 900
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_E2_J22
+    from_node: E2
+    to_node: J22
+    geometry:
+      - - 900
+        - 0
+      - - 600
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_S0_J20
+    from_node: S0
+    to_node: J20
+    geometry:
+      - - 0
+        - -300
+      - - 0
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J20_S0
+    from_node: J20
+    to_node: S0
+    geometry:
+      - - 0
+        - 0
+      - - 0
+        - -300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J20_J10
+    from_node: J20
+    to_node: J10
+    geometry:
+      - - 0
+        - 0
+      - - 0
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J10_J20
+    from_node: J10
+    to_node: J20
+    geometry:
+      - - 0
+        - 300
+      - - 0
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J10_J00
+    from_node: J10
+    to_node: J00
+    geometry:
+      - - 0
+        - 300
+      - - 0
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J00_J10
+    from_node: J00
+    to_node: J10
+    geometry:
+      - - 0
+        - 600
+      - - 0
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J00_N0
+    from_node: J00
+    to_node: N0
+    geometry:
+      - - 0
+        - 600
+      - - 0
+        - 900
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_N0_J00
+    from_node: N0
+    to_node: J00
+    geometry:
+      - - 0
+        - 900
+      - - 0
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_S1_J21
+    from_node: S1
+    to_node: J21
+    geometry:
+      - - 300
+        - -300
+      - - 300
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J21_S1
+    from_node: J21
+    to_node: S1
+    geometry:
+      - - 300
+        - 0
+      - - 300
+        - -300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J21_J11
+    from_node: J21
+    to_node: J11
+    geometry:
+      - - 300
+        - 0
+      - - 300
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J11_J21
+    from_node: J11
+    to_node: J21
+    geometry:
+      - - 300
+        - 300
+      - - 300
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J11_J01
+    from_node: J11
+    to_node: J01
+    geometry:
+      - - 300
+        - 300
+      - - 300
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J01_J11
+    from_node: J01
+    to_node: J11
+    geometry:
+      - - 300
+        - 600
+      - - 300
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J01_N1
+    from_node: J01
+    to_node: N1
+    geometry:
+      - - 300
+        - 600
+      - - 300
+        - 900
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_N1_J01
+    from_node: N1
+    to_node: J01
+    geometry:
+      - - 300
+        - 900
+      - - 300
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_S2_J22
+    from_node: S2
+    to_node: J22
+    geometry:
+      - - 600
+        - -300
+      - - 600
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J22_S2
+    from_node: J22
+    to_node: S2
+    geometry:
+      - - 600
+        - 0
+      - - 600
+        - -300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J22_J12
+    from_node: J22
+    to_node: J12
+    geometry:
+      - - 600
+        - 0
+      - - 600
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J12_J22
+    from_node: J12
+    to_node: J22
+    geometry:
+      - - 600
+        - 300
+      - - 600
+        - 0
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J12_J02
+    from_node: J12
+    to_node: J02
+    geometry:
+      - - 600
+        - 300
+      - - 600
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J02_J12
+    from_node: J02
+    to_node: J12
+    geometry:
+      - - 600
+        - 600
+      - - 600
+        - 300
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_J02_N2
+    from_node: J02
+    to_node: N2
+    geometry:
+      - - 600
+        - 600
+      - - 600
+        - 900
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+  - id: L_N2_J02
+    from_node: N2
+    to_node: J02
+    geometry:
+      - - 600
+        - 900
+      - - 600
+        - 600
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+      - id: 1
+        width: 3.5
+        speed_limit: 13.89
+        allowed_classes: []
+    median_gap: 0.5
+junctions:
+  - node_id: J00
+    control: signal
+    movements:
+      - id: M_J00_W_thru
+        from_link: L_W0_J00
+        to_link: L_J00_J01
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J00_W_left
+        from_link: L_W0_J00
+        to_link: L_J00_N0
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J00_W_right
+        from_link: L_W0_J00
+        to_link: L_J00_J10
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J00_E_thru
+        from_link: L_J01_J00
+        to_link: L_J00_W0
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J00_E_left
+        from_link: L_J01_J00
+        to_link: L_J00_J10
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J00_E_right
+        from_link: L_J01_J00
+        to_link: L_J00_N0
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J00_S_thru
+        from_link: L_J10_J00
+        to_link: L_J00_N0
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J00_S_left
+        from_link: L_J10_J00
+        to_link: L_J00_W0
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J00_S_right
+        from_link: L_J10_J00
+        to_link: L_J00_J01
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J00_N_thru
+        from_link: L_N0_J00
+        to_link: L_J00_J10
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J00_N_left
+        from_link: L_N0_J00
+        to_link: L_J00_J01
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J00_N_right
+        from_link: L_N0_J00
+        to_link: L_J00_W0
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 0
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J00_W_thru
+            - M_J00_W_right
+            - M_J00_E_thru
+            - M_J00_E_right
+          permitted_movements:
+            - M_J00_W_left
+            - M_J00_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J00_S_thru
+            - M_J00_S_right
+            - M_J00_N_thru
+            - M_J00_N_right
+          permitted_movements:
+            - M_J00_S_left
+            - M_J00_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J01
+    control: signal
+    movements:
+      - id: M_J01_W_thru
+        from_link: L_J00_J01
+        to_link: L_J01_J02
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J01_W_left
+        from_link: L_J00_J01
+        to_link: L_J01_N1
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J01_W_right
+        from_link: L_J00_J01
+        to_link: L_J01_J11
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J01_E_thru
+        from_link: L_J02_J01
+        to_link: L_J01_J00
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J01_E_left
+        from_link: L_J02_J01
+        to_link: L_J01_J11
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J01_E_right
+        from_link: L_J02_J01
+        to_link: L_J01_N1
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J01_S_thru
+        from_link: L_J11_J01
+        to_link: L_J01_N1
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J01_S_left
+        from_link: L_J11_J01
+        to_link: L_J01_J00
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J01_S_right
+        from_link: L_J11_J01
+        to_link: L_J01_J02
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J01_N_thru
+        from_link: L_N1_J01
+        to_link: L_J01_J11
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J01_N_left
+        from_link: L_N1_J01
+        to_link: L_J01_J02
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J01_N_right
+        from_link: L_N1_J01
+        to_link: L_J01_J00
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 5
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J01_W_thru
+            - M_J01_W_right
+            - M_J01_E_thru
+            - M_J01_E_right
+          permitted_movements:
+            - M_J01_W_left
+            - M_J01_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J01_S_thru
+            - M_J01_S_right
+            - M_J01_N_thru
+            - M_J01_N_right
+          permitted_movements:
+            - M_J01_S_left
+            - M_J01_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J02
+    control: signal
+    movements:
+      - id: M_J02_W_thru
+        from_link: L_J01_J02
+        to_link: L_J02_E0
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J02_W_left
+        from_link: L_J01_J02
+        to_link: L_J02_N2
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J02_W_right
+        from_link: L_J01_J02
+        to_link: L_J02_J12
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J02_E_thru
+        from_link: L_E0_J02
+        to_link: L_J02_J01
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J02_E_left
+        from_link: L_E0_J02
+        to_link: L_J02_J12
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J02_E_right
+        from_link: L_E0_J02
+        to_link: L_J02_N2
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J02_S_thru
+        from_link: L_J12_J02
+        to_link: L_J02_N2
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J02_S_left
+        from_link: L_J12_J02
+        to_link: L_J02_J01
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J02_S_right
+        from_link: L_J12_J02
+        to_link: L_J02_E0
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J02_N_thru
+        from_link: L_N2_J02
+        to_link: L_J02_J12
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J02_N_left
+        from_link: L_N2_J02
+        to_link: L_J02_E0
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J02_N_right
+        from_link: L_N2_J02
+        to_link: L_J02_J01
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 10
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J02_W_thru
+            - M_J02_W_right
+            - M_J02_E_thru
+            - M_J02_E_right
+          permitted_movements:
+            - M_J02_W_left
+            - M_J02_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J02_S_thru
+            - M_J02_S_right
+            - M_J02_N_thru
+            - M_J02_N_right
+          permitted_movements:
+            - M_J02_S_left
+            - M_J02_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J10
+    control: signal
+    movements:
+      - id: M_J10_W_thru
+        from_link: L_W1_J10
+        to_link: L_J10_J11
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J10_W_left
+        from_link: L_W1_J10
+        to_link: L_J10_J00
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J10_W_right
+        from_link: L_W1_J10
+        to_link: L_J10_J20
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J10_E_thru
+        from_link: L_J11_J10
+        to_link: L_J10_W1
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J10_E_left
+        from_link: L_J11_J10
+        to_link: L_J10_J20
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J10_E_right
+        from_link: L_J11_J10
+        to_link: L_J10_J00
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J10_S_thru
+        from_link: L_J20_J10
+        to_link: L_J10_J00
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J10_S_left
+        from_link: L_J20_J10
+        to_link: L_J10_W1
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J10_S_right
+        from_link: L_J20_J10
+        to_link: L_J10_J11
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J10_N_thru
+        from_link: L_J00_J10
+        to_link: L_J10_J20
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J10_N_left
+        from_link: L_J00_J10
+        to_link: L_J10_J11
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J10_N_right
+        from_link: L_J00_J10
+        to_link: L_J10_W1
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 0
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J10_W_thru
+            - M_J10_W_right
+            - M_J10_E_thru
+            - M_J10_E_right
+          permitted_movements:
+            - M_J10_W_left
+            - M_J10_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J10_S_thru
+            - M_J10_S_right
+            - M_J10_N_thru
+            - M_J10_N_right
+          permitted_movements:
+            - M_J10_S_left
+            - M_J10_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J11
+    control: signal
+    movements:
+      - id: M_L_J10_J11_L_J11_J12
+        from_link: L_J10_J11
+        to_link: L_J11_J12
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J10_J11_L_J11_J21
+        from_link: L_J10_J11
+        to_link: L_J11_J21
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J10_J11_L_J11_J01
+        from_link: L_J10_J11
+        to_link: L_J11_J01
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: left
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_L_J12_J11_L_J11_J10
+        from_link: L_J12_J11
+        to_link: L_J11_J10
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J12_J11_L_J11_J21
+        from_link: L_J12_J11
+        to_link: L_J11_J21
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: left
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J12_J11_L_J11_J01
+        from_link: L_J12_J11
+        to_link: L_J11_J01
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_L_J21_J11_L_J11_J10
+        from_link: L_J21_J11
+        to_link: L_J11_J10
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: left
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J21_J11_L_J11_J12
+        from_link: L_J21_J11
+        to_link: L_J11_J12
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J21_J11_L_J11_J01
+        from_link: L_J21_J11
+        to_link: L_J11_J01
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_L_J01_J11_L_J11_J10
+        from_link: L_J01_J11
+        to_link: L_J11_J10
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J01_J11_L_J11_J12
+        from_link: L_J01_J11
+        to_link: L_J11_J12
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: left
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_L_J01_J11_L_J11_J21
+        from_link: L_J01_J11
+        to_link: L_J11_J21
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+    conflict_pairs:
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J12_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J12_J11_L_J11_J21
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J12_J11_L_J11_J01
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J21_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J21_J11_L_J11_J12
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J21_J11_L_J11_J01
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J10_J11_L_J11_J12
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J12_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J12_J11_L_J11_J21
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J12_J11_L_J11_J01
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J21_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J21_J11_L_J11_J12
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J21_J11_L_J11_J01
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J10_J11_L_J11_J21
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J12_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J12_J11_L_J11_J21
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J12_J11_L_J11_J01
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J21_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J21_J11_L_J11_J12
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J21_J11_L_J11_J01
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J10_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J12_J11_L_J11_J10
+        - M_L_J21_J11_L_J11_J10
+      - - M_L_J12_J11_L_J11_J10
+        - M_L_J21_J11_L_J11_J12
+      - - M_L_J12_J11_L_J11_J10
+        - M_L_J21_J11_L_J11_J01
+      - - M_L_J12_J11_L_J11_J10
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J12_J11_L_J11_J10
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J12_J11_L_J11_J10
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J12_J11_L_J11_J21
+        - M_L_J21_J11_L_J11_J10
+      - - M_L_J12_J11_L_J11_J21
+        - M_L_J21_J11_L_J11_J12
+      - - M_L_J12_J11_L_J11_J21
+        - M_L_J21_J11_L_J11_J01
+      - - M_L_J12_J11_L_J11_J21
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J12_J11_L_J11_J21
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J12_J11_L_J11_J21
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J12_J11_L_J11_J01
+        - M_L_J21_J11_L_J11_J10
+      - - M_L_J12_J11_L_J11_J01
+        - M_L_J21_J11_L_J11_J12
+      - - M_L_J12_J11_L_J11_J01
+        - M_L_J21_J11_L_J11_J01
+      - - M_L_J12_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J12_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J12_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J21_J11_L_J11_J10
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J21_J11_L_J11_J10
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J21_J11_L_J11_J10
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J21_J11_L_J11_J12
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J21_J11_L_J11_J12
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J21_J11_L_J11_J12
+        - M_L_J01_J11_L_J11_J21
+      - - M_L_J21_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J10
+      - - M_L_J21_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J12
+      - - M_L_J21_J11_L_J11_J01
+        - M_L_J01_J11_L_J11_J21
+    signal_plan:
+      cycle_time: 60
+      offset: 0
+      phases:
+        - id: P1
+          duration: 25
+          green_movements:
+            - M_L_J21_J11_L_J11_J12
+            - M_L_J21_J11_L_J11_J01
+            - M_L_J01_J11_L_J11_J10
+            - M_L_J01_J11_L_J11_J21
+          permitted_movements:
+            - M_L_J21_J11_L_J11_J10
+            - M_L_J01_J11_L_J11_J12
+          amber_time: 3
+          all_red_time: 2
+        - id: P2
+          duration: 25
+          green_movements:
+            - M_L_J10_J11_L_J11_J12
+            - M_L_J10_J11_L_J11_J21
+            - M_L_J12_J11_L_J11_J10
+            - M_L_J12_J11_L_J11_J01
+          permitted_movements:
+            - M_L_J10_J11_L_J11_J01
+            - M_L_J12_J11_L_J11_J21
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+    stop_line_offsets:
+      L_J12_J11:
+        '0': 5
+  - node_id: J12
+    control: signal
+    movements:
+      - id: M_J12_W_thru
+        from_link: L_J11_J12
+        to_link: L_J12_E1
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J12_W_left
+        from_link: L_J11_J12
+        to_link: L_J12_J02
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J12_W_right
+        from_link: L_J11_J12
+        to_link: L_J12_J22
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J12_E_thru
+        from_link: L_E1_J12
+        to_link: L_J12_J11
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J12_E_left
+        from_link: L_E1_J12
+        to_link: L_J12_J22
+        from_lanes: []
+        to_lanes: []
+        type: left
+      - id: M_J12_E_right
+        from_link: L_E1_J12
+        to_link: L_J12_J02
+        from_lanes: []
+        to_lanes: []
+        type: right
+      - id: M_J12_S_thru
+        from_link: L_J22_J12
+        to_link: L_J12_J02
+        from_lanes: []
+        to_lanes: []
+        type: through
+      - id: M_J12_S_left
+        from_link: L_J22_J12
+        to_link: L_J12_J11
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+          - from: 0
+            to: 0
+      - id: M_J12_S_right
+        from_link: L_J22_J12
+        to_link: L_J12_E1
+        from_lanes: []
+        to_lanes: []
+        type: right
+      - id: M_J12_N_thru
+        from_link: L_J02_J12
+        to_link: L_J12_J22
+        from_lanes: []
+        to_lanes: []
+        type: through
+      - id: M_J12_N_left
+        from_link: L_J02_J12
+        to_link: L_J12_E1
+        from_lanes: []
+        to_lanes: []
+        type: left
+      - id: M_J12_N_right
+        from_link: L_J02_J12
+        to_link: L_J12_J11
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 10
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J12_W_thru
+            - M_J12_W_right
+            - M_J12_E_thru
+            - M_J12_E_right
+          permitted_movements:
+            - M_J12_W_left
+            - M_J12_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J12_S_thru
+            - M_J12_S_right
+            - M_J12_N_thru
+            - M_J12_N_right
+          permitted_movements:
+            - M_J12_S_left
+            - M_J12_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J20
+    control: signal
+    movements:
+      - id: M_J20_W_thru
+        from_link: L_W2_J20
+        to_link: L_J20_J21
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J20_W_left
+        from_link: L_W2_J20
+        to_link: L_J20_J10
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J20_W_right
+        from_link: L_W2_J20
+        to_link: L_J20_S0
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J20_E_thru
+        from_link: L_J21_J20
+        to_link: L_J20_W2
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J20_E_left
+        from_link: L_J21_J20
+        to_link: L_J20_S0
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J20_E_right
+        from_link: L_J21_J20
+        to_link: L_J20_J10
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J20_S_thru
+        from_link: L_S0_J20
+        to_link: L_J20_J10
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J20_S_left
+        from_link: L_S0_J20
+        to_link: L_J20_W2
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J20_S_right
+        from_link: L_S0_J20
+        to_link: L_J20_J21
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J20_N_thru
+        from_link: L_J10_J20
+        to_link: L_J20_S0
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J20_N_left
+        from_link: L_J10_J20
+        to_link: L_J20_J21
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J20_N_right
+        from_link: L_J10_J20
+        to_link: L_J20_W2
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 0
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J20_W_thru
+            - M_J20_W_right
+            - M_J20_E_thru
+            - M_J20_E_right
+          permitted_movements:
+            - M_J20_W_left
+            - M_J20_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J20_S_thru
+            - M_J20_S_right
+            - M_J20_N_thru
+            - M_J20_N_right
+          permitted_movements:
+            - M_J20_S_left
+            - M_J20_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J21
+    control: signal
+    movements:
+      - id: M_J21_W_thru
+        from_link: L_J20_J21
+        to_link: L_J21_J22
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J21_W_left
+        from_link: L_J20_J21
+        to_link: L_J21_J11
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J21_W_right
+        from_link: L_J20_J21
+        to_link: L_J21_S1
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J21_E_thru
+        from_link: L_J22_J21
+        to_link: L_J21_J20
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J21_E_left
+        from_link: L_J22_J21
+        to_link: L_J21_S1
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J21_E_right
+        from_link: L_J22_J21
+        to_link: L_J21_J11
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J21_S_thru
+        from_link: L_S1_J21
+        to_link: L_J21_J11
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J21_S_left
+        from_link: L_S1_J21
+        to_link: L_J21_J20
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J21_S_right
+        from_link: L_S1_J21
+        to_link: L_J21_J22
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J21_N_thru
+        from_link: L_J11_J21
+        to_link: L_J21_S1
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J21_N_left
+        from_link: L_J11_J21
+        to_link: L_J21_J22
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J21_N_right
+        from_link: L_J11_J21
+        to_link: L_J21_J20
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 5
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J21_W_thru
+            - M_J21_W_right
+            - M_J21_E_thru
+            - M_J21_E_right
+          permitted_movements:
+            - M_J21_W_left
+            - M_J21_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J21_S_thru
+            - M_J21_S_right
+            - M_J21_N_thru
+            - M_J21_N_right
+          permitted_movements:
+            - M_J21_S_left
+            - M_J21_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+  - node_id: J22
+    control: signal
+    movements:
+      - id: M_J22_W_thru
+        from_link: L_J21_J22
+        to_link: L_J22_E2
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J22_W_left
+        from_link: L_J21_J22
+        to_link: L_J22_J12
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J22_W_right
+        from_link: L_J21_J22
+        to_link: L_J22_S2
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J22_E_thru
+        from_link: L_E2_J22
+        to_link: L_J22_J21
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J22_E_left
+        from_link: L_E2_J22
+        to_link: L_J22_S2
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J22_E_right
+        from_link: L_E2_J22
+        to_link: L_J22_J12
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J22_S_thru
+        from_link: L_S2_J22
+        to_link: L_J22_J12
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J22_S_left
+        from_link: L_S2_J22
+        to_link: L_J22_J21
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J22_S_right
+        from_link: L_S2_J22
+        to_link: L_J22_E2
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+      - id: M_J22_N_thru
+        from_link: L_J12_J22
+        to_link: L_J22_S2
+        from_lanes:
+          - 0
+          - 1
+        to_lanes:
+          - 0
+          - 1
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+      - id: M_J22_N_left
+        from_link: L_J12_J22
+        to_link: L_J22_E2
+        from_lanes:
+          - 1
+        to_lanes:
+          - 1
+        type: left
+        lane_mapping:
+          - from: 1
+            to: 1
+      - id: M_J22_N_right
+        from_link: L_J12_J22
+        to_link: L_J22_J21
+        from_lanes:
+          - 0
+        to_lanes:
+          - 0
+        type: right
+        lane_mapping:
+          - from: 0
+            to: 0
+    conflict_pairs: []
+    signal_plan:
+      cycle_time: 60
+      offset: 10
+      phases:
+        - id: P_EW
+          duration: 25
+          green_movements:
+            - M_J22_W_thru
+            - M_J22_W_right
+            - M_J22_E_thru
+            - M_J22_E_right
+          permitted_movements:
+            - M_J22_W_left
+            - M_J22_E_left
+          amber_time: 3
+          all_red_time: 2
+        - id: P_NS
+          duration: 25
+          green_movements:
+            - M_J22_S_thru
+            - M_J22_S_right
+            - M_J22_N_thru
+            - M_J22_N_right
+          permitted_movements:
+            - M_J22_S_left
+            - M_J22_N_left
+          amber_time: 3
+          all_red_time: 2
+    geometry:
+      setback: 5
+
+detectors:
+  - id: D_J10_W
+    link_id: L_W1_J10
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J10_E
+    link_id: L_J11_J10
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J10_S
+    link_id: L_J20_J10
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J10_N
+    link_id: L_J00_J10
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J11_W
+    link_id: L_J10_J11
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J11_E
+    link_id: L_J12_J11
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J11_S
+    link_id: L_J21_J11
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J11_N
+    link_id: L_J01_J11
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J12_W
+    link_id: L_J11_J12
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J12_E
+    link_id: L_E1_J12
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J12_S
+    link_id: L_J22_J12
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30
+  - id: D_J12_N
+    link_id: L_J02_J12
+    position: 250
+    lanes: [0, 1]
+    aggregation_interval: 30

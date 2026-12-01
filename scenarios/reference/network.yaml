@@ -1,0 +1,407 @@
+schema_version: 1
+# =============================================================================
+# Network Configuration — Complete Reference
+# =============================================================================
+# All possible fields with comments. Optional fields show their defaults.
+# Units: meters, m/s, m/s², seconds — always SI.
+
+metadata:
+  name: "Reference Network"              # required — human-readable name
+  author: "Assimilator Team"             # optional (default: null)
+  coordinate_system: metric              # default: metric (only option)
+  z_enabled: false                       # default: false — reserved for gradients
+  map_origin: [-77.0291, -12.1192]       # optional [longitude, latitude] for map projection
+
+# =============================================================================
+# Nodes
+# =============================================================================
+# Types: endpoint (OD origin/dest), junction (intersection), waypoint (pass-through)
+
+nodes:
+  # --- Endpoints (origins/destinations for demand) ---
+  - id: N1
+    point: [0.0, 0.0]
+    # z: 0.0                             # optional, only when z_enabled: true
+    type: endpoint
+
+  - id: N2
+    point: [600.0, 0.0]
+    type: endpoint
+
+  - id: N3
+    point: [300.0, 300.0]
+    type: endpoint
+
+  - id: N4
+    point: [300.0, -300.0]
+    type: endpoint
+
+  - id: N5
+    point: [900.0, 0.0]
+    type: endpoint
+
+  # --- Junction (full intersection with conflicts, signals, gap acceptance) ---
+  - id: J1
+    point: [300.0, 0.0]
+    type: junction
+
+  # --- Waypoint (transparent pass-through, no stopping) ---
+  - id: W1
+    point: [750.0, 0.0]
+    type: waypoint
+
+# =============================================================================
+# Links
+# =============================================================================
+
+links:
+  # --- Simple straight link (2 lanes, no special features) ---
+  - id: L1
+    from_node: N1
+    to_node: J1
+    geometry: [[0.0, 0.0], [300.0, 0.0]]   # >= 2 points, meters
+    lateral_offset: 0.0                      # default: 0.0 — shift perpendicular (positive = right)
+    median_gap: 0.5                          # default: 0.5 — gap between opposing carriageways
+    lanes:
+      - id: 0                               # 0 = leftmost lane
+        width: 3.5                           # meters
+        speed_limit: 16.67                   # m/s (60 km/h)
+        allowed_classes: []                  # empty = all classes allowed
+        no_change_left: false                # default: false
+        no_change_right: false               # default: false
+      - id: 1
+        width: 3.5
+        speed_limit: 16.67
+        allowed_classes: []
+
+  # Reverse direction (bidirectional pair)
+  - id: L1_rev
+    from_node: J1
+    to_node: N1
+    geometry: [[300.0, 0.0], [0.0, 0.0]]
+    median_gap: 0.5                          # should match L1 for consistent median
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 16.67
+      - id: 1
+        width: 3.5
+        speed_limit: 16.67
+
+  # --- Link with lane change restrictions ---
+  - id: L2
+    from_node: J1
+    to_node: W1
+    geometry: [[300.0, 0.0], [750.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 22.22                   # m/s (80 km/h)
+        no_change_left: true                 # cannot change left from this lane
+        no_change_right: false
+      - id: 1
+        width: 3.5
+        speed_limit: 22.22
+        no_change_left: false
+        no_change_right: true                # cannot change right from this lane
+
+  - id: L2_rev
+    from_node: W1
+    to_node: J1
+    geometry: [[750.0, 0.0], [300.0, 0.0]]
+    median_gap: 0.5
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 22.22
+      - id: 1
+        width: 3.5
+        speed_limit: 22.22
+
+  # --- Link from waypoint to endpoint ---
+  - id: L3
+    from_node: W1
+    to_node: N5
+    geometry: [[750.0, 0.0], [900.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 22.22
+      - id: 1
+        width: 3.5
+        speed_limit: 22.22
+
+  - id: L3_rev
+    from_node: N5
+    to_node: W1
+    geometry: [[900.0, 0.0], [750.0, 0.0]]
+    median_gap: 0.5
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 22.22
+      - id: 1
+        width: 3.5
+        speed_limit: 22.22
+
+  # --- North approach (single lane) ---
+  - id: L_north
+    from_node: N3
+    to_node: J1
+    geometry: [[300.0, 300.0], [300.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89                   # m/s (50 km/h)
+
+  - id: L_north_rev
+    from_node: J1
+    to_node: N3
+    geometry: [[300.0, 0.0], [300.0, 300.0]]
+    median_gap: 0.5
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+
+  # --- South approach (single lane) ---
+  - id: L_south
+    from_node: N4
+    to_node: J1
+    geometry: [[300.0, -300.0], [300.0, 0.0]]
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+
+  - id: L_south_rev
+    from_node: J1
+    to_node: N4
+    geometry: [[300.0, 0.0], [300.0, -300.0]]
+    median_gap: 0.5
+    lanes:
+      - id: 0
+        width: 3.5
+        speed_limit: 13.89
+
+  # --- Curved link using anchors (Bezier spline) ---
+  # - id: L_curved
+  #   from_node: N1
+  #   to_node: N3
+  #   geometry: [[0, 0], [150, 200], [300, 300]]    # auto-generated from anchors
+  #   anchors:
+  #     # First anchor: point = null (locked to from_node)
+  #     - handle_out: [100.0, 50.0]                  # relative [dx, dy] from node pos
+  #     # Intermediate anchor (optional, for multi-segment splines)
+  #     - point: [150.0, 150.0]                      # explicit position
+  #       handle_in: [-30.0, -20.0]                  # relative offset
+  #       handle_out: [30.0, 20.0]                   # relative offset
+  #     # Last anchor: point = null (locked to to_node)
+  #     - handle_in: [-50.0, -100.0]                 # relative [dx, dy] from node pos
+  #   lanes:
+  #     - id: 0
+  #       width: 3.5
+  #       speed_limit: 13.89
+
+# =============================================================================
+# Junctions
+# =============================================================================
+
+junctions:
+  # --- Signalized junction (full 4-way with protected + permitted phases) ---
+  - node_id: J1
+    control: signal                          # signal | unsignalized
+
+    # Optional explicit polygon (auto-generated from link endpoints if omitted)
+    geometry:
+      setback: 8.0                           # default: 5.0 — arm distance from center (meters)
+      # vertices: []                         # explicit polygon vertices (overrides setback)
+
+    # Per-lane stop line offsets (optional, default: {})
+    # Positive values move stop line further back from junction
+    stop_line_offsets:
+      L1:
+        "0": 0.0                             # lane 0: no extra offset
+        "1": 1.5                             # lane 1: stop 1.5m further back
+
+    # Gap acceptance parameters (for permitted turns)
+    gap_acceptance:
+      critical_gap: 4.5                      # default: 4.5s — minimum acceptable gap (HCM); accepts a Stochastic distribution for per-driver variation
+      follow_up_time: 2.5                    # default: 2.5s — headway between acceptors
+
+    movements:
+      # --- East-West through (protected, major) ---
+      - id: M_ew_thru
+        from_link: L1
+        to_link: L2
+        from_lanes: [0, 1]
+        to_lanes: [0, 1]
+        type: through                        # through | left | right | u-turn
+        # turn_speed: null                   # optional override m/s (auto: sqrt(R*3.0))
+        priority: major                      # default: major | minor
+        # yields_to: []                      # only for minor movements
+        lane_mapping:                        # explicit lane-to-lane (optional)
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+        # control_points: null               # optional Bezier [[tangent,lateral],[tangent,lateral]]
+
+      # --- West-East through ---
+      - id: M_we_thru
+        from_link: L2_rev
+        to_link: L1_rev
+        from_lanes: [0, 1]
+        to_lanes: [0, 1]
+        type: through
+        lane_mapping:
+          - from: 0
+            to: 0
+          - from: 1
+            to: 1
+
+      # --- East to North left turn (permitted — must gap-accept) ---
+      - id: M_e_left
+        from_link: L1
+        to_link: L_north_rev
+        from_lanes: [0]
+        to_lanes: [0]
+        type: left
+        # turn_speed: 6.7                    # optional override
+        # control_points: [[12.0, 2.0], [12.0, -2.0]]  # custom Bezier path
+
+      # --- East to South right turn ---
+      - id: M_e_right
+        from_link: L1
+        to_link: L_south_rev
+        from_lanes: [1]
+        to_lanes: [0]
+        type: right
+
+      # --- North to East left turn (minor, yields to east-west through) ---
+      - id: M_n_left
+        from_link: L_north
+        to_link: L2
+        from_lanes: [0]
+        to_lanes: [1]
+        type: left
+        priority: minor                      # must yield
+        yields_to: [M_ew_thru]              # gap-accept against this movement
+
+      # --- North to West right turn ---
+      - id: M_n_right
+        from_link: L_north
+        to_link: L1_rev
+        from_lanes: [0]
+        to_lanes: [0]
+        type: right
+
+      # --- South to West left turn ---
+      - id: M_s_left
+        from_link: L_south
+        to_link: L1_rev
+        from_lanes: [0]
+        to_lanes: [0]
+        type: left
+        priority: minor
+        yields_to: [M_ew_thru]
+
+      # --- South to East right turn ---
+      - id: M_s_right
+        from_link: L_south
+        to_link: L2
+        from_lanes: [0]
+        to_lanes: [0]
+        type: right
+
+    # Auto-generated if empty — all movements from different approaches conflict
+    # Exception: opposing through on bidi roads excluded automatically
+    conflict_pairs:
+      - [M_ew_thru, M_n_left]
+      - [M_ew_thru, M_n_right]
+      - [M_ew_thru, M_s_left]
+      - [M_ew_thru, M_s_right]
+      - [M_e_left, M_n_left]
+      - [M_e_left, M_s_right]
+      - [M_e_right, M_n_right]
+
+    signal_plan:
+      cycle_time: 52.0                       # total cycle in seconds (= 22 + 3 + 2 + 20 + 3 + 2)
+      offset: 0.0                            # default: 0.0 — coordination offset
+
+      phases:
+        - id: P1
+          duration: 22.0                     # green time in seconds
+          green_movements: [M_ew_thru, M_we_thru, M_e_right]   # protected
+          permitted_movements: [M_e_left]    # permitted (gap-accept vs protected)
+          amber_time: 3.0                    # seconds
+          all_red_time: 2.0                  # seconds
+
+        - id: P2
+          duration: 20.0
+          green_movements: [M_n_left, M_n_right, M_s_left, M_s_right]
+          permitted_movements: []
+          amber_time: 3.0
+          all_red_time: 2.0
+
+
+# =============================================================================
+# Priority Junction Example (commented out — use instead of signal)
+# =============================================================================
+#
+#  - node_id: J1
+#    control: unsignalized
+#    rule: priority
+#    movements:
+#      - id: M_major
+#        from_link: L1
+#        to_link: L2
+#        from_lanes: [0, 1]
+#        to_lanes: [0, 1]
+#        type: through
+#        priority: major                     # proceeds without gap check
+#      - id: M_minor
+#        from_link: L_north
+#        to_link: L_south_rev
+#        from_lanes: [0]
+#        to_lanes: [0]
+#        type: through
+#        priority: minor                     # must gap-accept
+#        yields_to: [M_major]               # yield against these movements
+
+
+# =============================================================================
+# Unsignalized Junction Example (commented out — use instead of signal)
+# =============================================================================
+#
+#  - node_id: J1
+#    control: unsignalized
+#    rule: priority_right                    # priority_right | all_way_stop | null
+#    stop_time: 2.0                          # default: 2.0s (all_way_stop minimum wait)
+#    gap_acceptance:
+#      critical_gap: 5.0
+#      follow_up_time: 3.0
+#    movements:
+#      - id: M1
+#        from_link: L1
+#        to_link: L2
+#        from_lanes: [0]
+#        to_lanes: [0]
+#        type: through
+
+# =============================================================================
+# Detectors
+# =============================================================================
+
+detectors:
+  - id: D1
+    link_id: L2
+    position: 100.0
+    lanes: null
+    aggregation_interval: 60.0
+
+  - id: D2
+    link_id: L1
+    position: 200.0
+    lanes: [0]
+    aggregation_interval: 300.0

@@ -1,0 +1,25 @@
+schema_version: 1
+metadata:
+  name: "T-Junction Merge Conflict Test"
+  description: "A T-junction without signals and no traffic yet: a network to add your own demand to."
+
+vehicle_classes:
+  - id: car
+    length: 4.5
+    min_gap: 2.0
+    max_speed: 15.0
+    max_acceleration: 3.0
+    max_deceleration: -6.0
+    car_following_model: idm
+    lane_changing_model: lmrs
+    reaction_time: 0
+
+simulation:
+  duration: 120
+  timestep: 0.1
+  warm_up: 0
+  random_seed: 42
+
+scenarios:
+  baseline:
+    network: network.yaml

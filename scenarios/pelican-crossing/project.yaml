@@ -1,0 +1,34 @@
+schema_version: 1
+metadata:
+  name: "Pelican Crossing"
+  description: "A 600 m street where cars give way to 120 pedestrians an hour at a crossing, then stop at a traffic signal."
+
+vehicle_classes:
+  - id: car
+    length: 4.5
+    min_gap: 2.0
+    max_speed: 13.89
+    max_acceleration: 3.0
+    max_deceleration: -6.0
+    car_following_model: idm
+    lane_changing_model: lmrs
+    reaction_time: 1.0
+    model_params:
+      idm:
+        desired_speed: 13.89
+        time_headway: 1.5
+        s0: 2.0
+        a: 1.5
+        b: 2.0
+        delta: 4
+
+simulation:
+  duration: 120.0
+  timestep: 0.1
+  warm_up: 0.0
+  random_seed: 42
+
+scenarios:
+  baseline:
+    network: network.yaml
+    demand: demand.yaml
