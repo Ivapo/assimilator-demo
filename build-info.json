@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "a792857",
-      "subject": "Merge maths-p1: one maths library for the engine on every target (asm-060 Phase 1)",
-      "date": "2026-12-05T17:15:49+01:00"
+      "sha": "63e9a44",
+      "subject": "Merge maths-p2: a check in CI that Linux and the browser give the Mac's bits (asm-060 Phase 2)",
+      "date": "2026-12-05T22:21:19+01:00"
     },
     {
-      "sha": "fbe20dd",
-      "subject": "spec: asm-060 Phase 1 shipped; the build record",
-      "date": "2026-12-05T15:29:47+01:00"
+      "sha": "8b98a0f",
+      "subject": "spec: asm-060 Phase 2 shipped; the build record",
+      "date": "2026-12-05T21:30:40+01:00"
     },
     {
-      "sha": "9dee72a",
-      "subject": "docs: asm-060 Phase 1's reconciliation (rules/maths.md, the manual, what-changed, OQ-13)",
-      "date": "2026-12-05T14:02:46+01:00"
+      "sha": "5e88bc1",
+      "subject": "docs: asm-060 Phase 2's reconciliation (rules/maths.md, CLAUDE.md, what-changed)",
+      "date": "2026-12-05T21:29:25+01:00"
     }
   ]
 }
