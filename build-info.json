@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "63e9a44",
-      "subject": "Merge maths-p2: a check in CI that Linux and the browser give the Mac's bits (asm-060 Phase 2)",
-      "date": "2026-12-05T22:21:19+01:00"
+      "sha": "4c8a64f",
+      "subject": "Merge small-fixes-30: the inspector's cooperation fields, the demo's focus ring, and the legacy viewer removed (small-fixes round 30)",
+      "date": "2026-12-12T22:46:50+01:00"
     },
     {
-      "sha": "8b98a0f",
-      "subject": "spec: asm-060 Phase 2 shipped; the build record",
-      "date": "2026-12-05T21:30:40+01:00"
+      "sha": "61aac21",
+      "subject": "specs, rules, docs: small-fixes-30, the record",
+      "date": "2026-12-12T16:05:14+01:00"
     },
     {
-      "sha": "5e88bc1",
-      "subject": "docs: asm-060 Phase 2's reconciliation (rules/maths.md, CLAUDE.md, what-changed)",
-      "date": "2026-12-05T21:29:25+01:00"
+      "sha": "95d7a3c",
+      "subject": "build: remove the legacy viewer and runner (small-fixes-30 (cxxxix))",
+      "date": "2026-12-12T16:03:20+01:00"
     }
   ]
 }
