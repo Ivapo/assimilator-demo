@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "080f746",
-      "subject": "Merge small-fixes-32: the inspector's exit-blocked row labelled raw, and a check on the parameter panel's layout (small-fixes round 32)",
-      "date": "2026-12-17T02:07:16+01:00"
+      "sha": "83da802",
+      "subject": "Merge synth-p4: fitting a city's demand to its traffic counts (asm-056 Phase 4)",
+      "date": "2026-12-17T13:47:34+01:00"
     },
     {
-      "sha": "6b0fb6c",
-      "subject": "specs, rules, docs: small-fixes-32, the record",
-      "date": "2026-12-17T01:25:24+01:00"
+      "sha": "044401a",
+      "subject": "Merge synth-p4-d: asm-056 Phases 4 and 9 drafted and decided, Phase 8 outlined (specs)",
+      "date": "2026-12-17T13:47:34+01:00"
     },
     {
-      "sha": "143fbd3",
-      "subject": "specs: fifteen citations of removed files marked (small-fixes-32 (cxxxi))",
-      "date": "2026-12-17T01:09:18+01:00"
+      "sha": "f5852fa",
+      "subject": "specs, rules, docs: asm-056 Phase 4 shipped; the record (7/7)",
+      "date": "2026-12-17T13:00:26+01:00"
     }
   ]
 }
