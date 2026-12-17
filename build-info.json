@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "6b5fa1d",
-      "subject": "Merge small-fixes-31: synthetic demand on numeric ids, and vehicle ids in the lane-change outputs (small-fixes round 31)",
-      "date": "2026-12-13T16:51:36+01:00"
+      "sha": "080f746",
+      "subject": "Merge small-fixes-32: the inspector's exit-blocked row labelled raw, and a check on the parameter panel's layout (small-fixes round 32)",
+      "date": "2026-12-17T02:07:16+01:00"
     },
     {
-      "sha": "17bcd14",
-      "subject": "specs, rules, docs: small-fixes-31, the record",
-      "date": "2026-12-13T15:31:41+01:00"
+      "sha": "6b0fb6c",
+      "subject": "specs, rules, docs: small-fixes-32, the record",
+      "date": "2026-12-17T01:25:24+01:00"
     },
     {
-      "sha": "1437a93",
-      "subject": "wasm: step_n and is_complete stop by steps_on; frames.tsv re-recorded (small-fixes-31 (cxxxii))",
-      "date": "2026-12-13T15:30:08+01:00"
+      "sha": "143fbd3",
+      "subject": "specs: fifteen citations of removed files marked (small-fixes-32 (cxxxi))",
+      "date": "2026-12-17T01:09:18+01:00"
     }
   ]
 }
