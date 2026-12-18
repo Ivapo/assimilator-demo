@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "83da802",
-      "subject": "Merge synth-p4: fitting a city's demand to its traffic counts (asm-056 Phase 4)",
-      "date": "2026-12-17T13:47:34+01:00"
+      "sha": "b4612ab",
+      "subject": "Merge mc-p1: eqasim's Melun imports and runs in meso (asm-061 Phase 1)",
+      "date": "2026-12-18T16:15:02+01:00"
     },
     {
-      "sha": "044401a",
-      "subject": "Merge synth-p4-d: asm-056 Phases 4 and 9 drafted and decided, Phase 8 outlined (specs)",
-      "date": "2026-12-17T13:47:34+01:00"
+      "sha": "a2e8b4d",
+      "subject": "Merge mode-choice-d: asm-061, mode choice from eqasim, drafted and decided (specs)",
+      "date": "2026-12-18T16:14:59+01:00"
     },
     {
-      "sha": "f5852fa",
-      "subject": "specs, rules, docs: asm-056 Phase 4 shipped; the record (7/7)",
-      "date": "2026-12-17T13:00:26+01:00"
+      "sha": "5823877",
+      "subject": "specs: asm-061 Phase 1 shipped; the record",
+      "date": "2026-12-18T10:32:00+01:00"
     }
   ]
 }
