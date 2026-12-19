@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "4787db6",
-      "subject": "Merge mc-p2: the mode-choice model as a library (asm-061 Phase 2)",
-      "date": "2026-12-19T13:02:07+01:00"
+      "sha": "22255a4",
+      "subject": "Merge sf34: small-fixes round 34, household attributes copied onto members by eqasim's rule",
+      "date": "2026-12-19T18:07:48+01:00"
     },
     {
-      "sha": "f310779",
-      "subject": "Merge mode-choice-p2-d: asm-061 Phase 2, the mode-choice model as a library, drafted and decided (specs)",
-      "date": "2026-12-19T13:02:03+01:00"
+      "sha": "3963481",
+      "subject": "specs, rules, docs: small-fixes-34, the record",
+      "date": "2026-12-19T16:57:54+01:00"
     },
     {
-      "sha": "5dc82bf",
-      "subject": "specs: asm-061 Phase 2 shipped; the record",
-      "date": "2026-12-19T02:45:44+01:00"
+      "sha": "e6ac87a",
+      "subject": "import: household attributes copied onto members by eqasim's rule (small-fixes-34 (clxiii))",
+      "date": "2026-12-19T16:50:14+01:00"
     }
   ]
 }
