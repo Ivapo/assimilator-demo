@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "b4612ab",
-      "subject": "Merge mc-p1: eqasim's Melun imports and runs in meso (asm-061 Phase 1)",
-      "date": "2026-12-18T16:15:02+01:00"
+      "sha": "6483549",
+      "subject": "Merge sf33: small-fixes round 33, the MATSim importer's U-turns at dead ends, one-link routes, bus-only links with no class",
+      "date": "2026-12-19T01:03:32+01:00"
     },
     {
-      "sha": "a2e8b4d",
-      "subject": "Merge mode-choice-d: asm-061, mode choice from eqasim, drafted and decided (specs)",
-      "date": "2026-12-18T16:14:59+01:00"
+      "sha": "e1a077b",
+      "subject": "specs, rules, docs: small-fixes-33, the record",
+      "date": "2026-12-18T22:36:06+01:00"
     },
     {
-      "sha": "5823877",
-      "subject": "specs: asm-061 Phase 1 shipped; the record",
-      "date": "2026-12-18T10:32:00+01:00"
+      "sha": "af7fe43",
+      "subject": "import: no transit class, no bus-only link (small-fixes-33 (clix))",
+      "date": "2026-12-18T22:29:42+01:00"
     }
   ]
 }
