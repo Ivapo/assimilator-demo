@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "22255a4",
-      "subject": "Merge sf34: small-fixes round 34, household attributes copied onto members by eqasim's rule",
-      "date": "2026-12-19T18:07:48+01:00"
+      "sha": "afe69b6",
+      "subject": "Merge transit-p11: days mixing car and transit legs run (asm-054 Phase 11)",
+      "date": "2026-12-19T23:40:31+01:00"
     },
     {
-      "sha": "3963481",
-      "subject": "specs, rules, docs: small-fixes-34, the record",
-      "date": "2026-12-19T16:57:54+01:00"
+      "sha": "8b434cb",
+      "subject": "Merge transit-mix-d: asm-054 Phase 11 drafted, reviewed READY, OQ-73 to OQ-77 decided",
+      "date": "2026-12-19T23:40:28+01:00"
     },
     {
-      "sha": "e6ac87a",
-      "subject": "import: household attributes copied onto members by eqasim's rule (small-fixes-34 (clxiii))",
-      "date": "2026-12-19T16:50:14+01:00"
+      "sha": "6d2c787",
+      "subject": "specs: asm-054 Phase 11 shipped (2026-12-19); the record",
+      "date": "2026-12-19T22:54:48+01:00"
     }
   ]
 }
