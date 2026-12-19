@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "6483549",
-      "subject": "Merge sf33: small-fixes round 33, the MATSim importer's U-turns at dead ends, one-link routes, bus-only links with no class",
-      "date": "2026-12-19T01:03:32+01:00"
+      "sha": "4787db6",
+      "subject": "Merge mc-p2: the mode-choice model as a library (asm-061 Phase 2)",
+      "date": "2026-12-19T13:02:07+01:00"
     },
     {
-      "sha": "e1a077b",
-      "subject": "specs, rules, docs: small-fixes-33, the record",
-      "date": "2026-12-18T22:36:06+01:00"
+      "sha": "f310779",
+      "subject": "Merge mode-choice-p2-d: asm-061 Phase 2, the mode-choice model as a library, drafted and decided (specs)",
+      "date": "2026-12-19T13:02:03+01:00"
     },
     {
-      "sha": "af7fe43",
-      "subject": "import: no transit class, no bus-only link (small-fixes-33 (clix))",
-      "date": "2026-12-18T22:29:42+01:00"
+      "sha": "5dc82bf",
+      "subject": "specs: asm-061 Phase 2 shipped; the record",
+      "date": "2026-12-19T02:45:44+01:00"
     }
   ]
 }
