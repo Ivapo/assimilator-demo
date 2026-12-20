@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "afe69b6",
-      "subject": "Merge transit-p11: days mixing car and transit legs run (asm-054 Phase 11)",
-      "date": "2026-12-19T23:40:31+01:00"
+      "sha": "4a75c42",
+      "subject": "Merge mc-p3: choosing a population's modes by a model (asm-061 Phase 3)",
+      "date": "2026-12-20T23:41:19+01:00"
     },
     {
-      "sha": "8b434cb",
-      "subject": "Merge transit-mix-d: asm-054 Phase 11 drafted, reviewed READY, OQ-73 to OQ-77 decided",
-      "date": "2026-12-19T23:40:28+01:00"
+      "sha": "e560eae",
+      "subject": "Merge mode-choice-p3-d: asm-061 Phase 3 drafted, reviewed READY, OQ-22 to OQ-29 decided",
+      "date": "2026-12-20T23:41:17+01:00"
     },
     {
-      "sha": "6d2c787",
-      "subject": "specs: asm-054 Phase 11 shipped (2026-12-19); the record",
-      "date": "2026-12-19T22:54:48+01:00"
+      "sha": "507a162",
+      "subject": "specs: asm-061 Phase 3 shipped (2026-12-20); K1 to K4 in the record",
+      "date": "2026-12-20T23:13:21+01:00"
     }
   ]
 }
