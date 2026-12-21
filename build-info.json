@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "4a75c42",
-      "subject": "Merge mc-p3: choosing a population's modes by a model (asm-061 Phase 3)",
-      "date": "2026-12-20T23:41:19+01:00"
+      "sha": "1467ddc",
+      "subject": "Merge mc-p4: the mode-choice model in the person loop (asm-061 Phase 4)",
+      "date": "2026-12-21T07:41:53+01:00"
     },
     {
-      "sha": "e560eae",
-      "subject": "Merge mode-choice-p3-d: asm-061 Phase 3 drafted, reviewed READY, OQ-22 to OQ-29 decided",
-      "date": "2026-12-20T23:41:17+01:00"
+      "sha": "23d057f",
+      "subject": "specs: asm-061 Phase 4 shipped (2026-12-21); K1 to K4 in the record",
+      "date": "2026-12-21T06:29:08+01:00"
     },
     {
-      "sha": "507a162",
-      "subject": "specs: asm-061 Phase 3 shipped (2026-12-20); K1 to K4 in the record",
-      "date": "2026-12-20T23:13:21+01:00"
+      "sha": "a691a52",
+      "subject": "rules, docs, specs: asm-061 Phase 4 reconciled; the exit gate passes against R4c; the record",
+      "date": "2026-12-21T06:03:39+01:00"
     }
   ]
 }
