@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "1467ddc",
-      "subject": "Merge mc-p4: the mode-choice model in the person loop (asm-061 Phase 4)",
-      "date": "2026-12-21T07:41:53+01:00"
+      "sha": "37669df",
+      "subject": "Merge sf35: small-fixes round 35, a bus-only link of infinite free speed kept at a stand-in and a schedule's listed transfers kept and routed",
+      "date": "2026-12-21T14:46:50+01:00"
     },
     {
-      "sha": "23d057f",
-      "subject": "specs: asm-061 Phase 4 shipped (2026-12-21); K1 to K4 in the record",
-      "date": "2026-12-21T06:29:08+01:00"
+      "sha": "e8a42d9",
+      "subject": "specs, rules, docs: small-fixes-35, the record",
+      "date": "2026-12-21T13:09:25+01:00"
     },
     {
-      "sha": "a691a52",
-      "subject": "rules, docs, specs: asm-061 Phase 4 reconciled; the exit gate passes against R4c; the record",
-      "date": "2026-12-21T06:03:39+01:00"
+      "sha": "1167946",
+      "subject": "import, transit: a bus-only link of infinite free speed kept at a stand-in; the schedule's listed transfers kept and routed (small-fixes-35 (clxix), (clxxi))",
+      "date": "2026-12-21T13:09:25+01:00"
     }
   ]
 }
