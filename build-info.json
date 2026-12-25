@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "612b3d9",
-      "subject": "Merge ll-p8: an imported road keeps its declared length, which meso runs drive (asm-049 Phase 8)",
-      "date": "2026-12-23T11:13:34+01:00"
+      "sha": "463ef44",
+      "subject": "Merge mode-choice-p6: a timetable with a wrong time imports, and a large network imports in seconds (asm-061 Phase 6)",
+      "date": "2026-12-25T08:05:51+01:00"
     },
     {
-      "sha": "c10d448",
-      "subject": "asm-049 Phase 8 shipped: the record of a link's declared length",
-      "date": "2026-12-22T23:33:21+01:00"
+      "sha": "22809b5",
+      "subject": "asm-061: Phase 6 shipped: rules, manual, change log and the record",
+      "date": "2026-12-25T02:12:52+01:00"
     },
     {
-      "sha": "a3c23d0",
-      "subject": "The length guard matches whole field names (asm-049 Phase 8)",
-      "date": "2026-12-22T23:13:08+01:00"
+      "sha": "e9ddb88",
+      "subject": "import: the links at a node are found once, not once per node (asm-061 Phase 6)",
+      "date": "2026-12-25T01:17:21+01:00"
     }
   ]
 }
