@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "463ef44",
-      "subject": "Merge mode-choice-p6: a timetable with a wrong time imports, and a large network imports in seconds (asm-061 Phase 6)",
-      "date": "2026-12-25T08:05:51+01:00"
+      "sha": "9859543",
+      "subject": "Merge net-build: a run on a large network starts sooner (asm-044 Phase 13)",
+      "date": "2026-12-25T23:11:00+01:00"
     },
     {
-      "sha": "22809b5",
-      "subject": "asm-061: Phase 6 shipped: rules, manual, change log and the record",
-      "date": "2026-12-25T02:12:52+01:00"
+      "sha": "907a063",
+      "subject": "Merge meso-step: a mesoscopic run costs by its traffic, not by the size of the map (asm-044 Phase 12)",
+      "date": "2026-12-25T23:10:54+01:00"
     },
     {
-      "sha": "e9ddb88",
-      "subject": "import: the links at a node are found once, not once per node (asm-061 Phase 6)",
-      "date": "2026-12-25T01:17:21+01:00"
+      "sha": "5067c6f",
+      "subject": "asm-044: Phase 13 shipped: the record, the rules and the documents",
+      "date": "2026-12-25T22:23:36+01:00"
     }
   ]
 }
