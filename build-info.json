@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "9859543",
-      "subject": "Merge net-build: a run on a large network starts sooner (asm-044 Phase 13)",
-      "date": "2026-12-25T23:11:00+01:00"
+      "sha": "08d56a3",
+      "subject": "Merge net-load: a large network needs far less memory (asm-044 Phase 14)",
+      "date": "2026-12-26T12:15:11+01:00"
     },
     {
-      "sha": "907a063",
-      "subject": "Merge meso-step: a mesoscopic run costs by its traffic, not by the size of the map (asm-044 Phase 12)",
-      "date": "2026-12-25T23:10:54+01:00"
+      "sha": "d6ad549",
+      "subject": "asm-044: Phase 14 shipped: the record, the rules and the documents",
+      "date": "2026-12-26T11:44:03+01:00"
     },
     {
-      "sha": "5067c6f",
-      "subject": "asm-044: Phase 13 shipped: the record, the rules and the documents",
-      "date": "2026-12-25T22:23:36+01:00"
+      "sha": "c8eac05",
+      "subject": "config, project: a large network is read in pieces (asm-044 Phase 14)",
+      "date": "2026-12-26T09:23:10+01:00"
     }
   ]
 }
