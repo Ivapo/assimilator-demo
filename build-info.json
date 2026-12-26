@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "08d56a3",
-      "subject": "Merge net-load: a large network needs far less memory (asm-044 Phase 14)",
-      "date": "2026-12-26T12:15:11+01:00"
+      "sha": "349b633",
+      "subject": "Merge mode-choice-p7: mode choice checked on a whole department (asm-061 Phase 7)",
+      "date": "2026-12-26T20:38:16+01:00"
     },
     {
-      "sha": "d6ad549",
-      "subject": "asm-044: Phase 14 shipped: the record, the rules and the documents",
-      "date": "2026-12-26T11:44:03+01:00"
+      "sha": "4fe7a68",
+      "subject": "Merge tram-p11: a tram is seen in its whole length and keeps its lane (asm-030 Phase 11)",
+      "date": "2026-12-26T20:38:07+01:00"
     },
     {
-      "sha": "c8eac05",
-      "subject": "config, project: a large network is read in pieces (asm-044 Phase 14)",
-      "date": "2026-12-26T09:23:10+01:00"
+      "sha": "a368ae9",
+      "subject": "asm-061: Phase 7 shipped: the record, the rules and the documents",
+      "date": "2026-12-26T18:00:10+01:00"
     }
   ]
 }
