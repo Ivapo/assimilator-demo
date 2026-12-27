@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "349b633",
-      "subject": "Merge mode-choice-p7: mode choice checked on a whole department (asm-061 Phase 7)",
-      "date": "2026-12-26T20:38:16+01:00"
+      "sha": "81a6dd1",
+      "subject": "Merge setup-mem: a city's persons fit on a laptop (asm-044 Phase 15)",
+      "date": "2026-12-27T17:18:01+01:00"
     },
     {
-      "sha": "4fe7a68",
-      "subject": "Merge tram-p11: a tram is seen in its whole length and keeps its lane (asm-030 Phase 11)",
-      "date": "2026-12-26T20:38:07+01:00"
+      "sha": "35f0726",
+      "subject": "Merge tram-p12: a tram bends in the picture (asm-030 Phase 12)",
+      "date": "2026-12-27T17:17:37+01:00"
     },
     {
-      "sha": "a368ae9",
-      "subject": "asm-061: Phase 7 shipped: the record, the rules and the documents",
-      "date": "2026-12-26T18:00:10+01:00"
+      "sha": "02a15a1",
+      "subject": "asm-044: Phase 15 shipped, the record and the documents",
+      "date": "2026-12-27T16:23:09+01:00"
     }
   ]
 }
