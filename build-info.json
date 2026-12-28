@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "81a6dd1",
-      "subject": "Merge setup-mem: a city's persons fit on a laptop (asm-044 Phase 15)",
-      "date": "2026-12-27T17:18:01+01:00"
+      "sha": "1f91a09",
+      "subject": "Merge tram-p16: cars and trams no longer collide in a junction (asm-030 Phase 16)",
+      "date": "2026-12-28T08:40:52+01:00"
     },
     {
-      "sha": "35f0726",
-      "subject": "Merge tram-p12: a tram bends in the picture (asm-030 Phase 12)",
-      "date": "2026-12-27T17:17:37+01:00"
+      "sha": "ea902fe",
+      "subject": "asm-030: Phase 16 shipped: the record",
+      "date": "2026-12-28T02:07:27+01:00"
     },
     {
-      "sha": "02a15a1",
-      "subject": "asm-044: Phase 15 shipped, the record and the documents",
-      "date": "2026-12-27T16:23:09+01:00"
+      "sha": "463c2b0",
+      "subject": "rules, docs: asm-030 Phase 16",
+      "date": "2026-12-28T00:53:28+01:00"
     }
   ]
 }
