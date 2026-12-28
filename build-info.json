@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "1f91a09",
-      "subject": "Merge tram-p16: cars and trams no longer collide in a junction (asm-030 Phase 16)",
-      "date": "2026-12-28T08:40:52+01:00"
+      "sha": "a137e4c",
+      "subject": "asm-016: Phase 13 accepted by the user",
+      "date": "2026-12-28T20:26:22+01:00"
     },
     {
-      "sha": "ea902fe",
-      "subject": "asm-030: Phase 16 shipped: the record",
-      "date": "2026-12-28T02:07:27+01:00"
+      "sha": "7481e6d",
+      "subject": "Merge wait-hold: nobody in a junction drives into whom they wait for (asm-016 Phase 13)",
+      "date": "2026-12-28T20:26:10+01:00"
     },
     {
-      "sha": "463c2b0",
-      "subject": "rules, docs: asm-030 Phase 16",
-      "date": "2026-12-28T00:53:28+01:00"
+      "sha": "7661e71",
+      "subject": "asm-016: Phase 13 shipped: the record",
+      "date": "2026-12-28T18:47:50+01:00"
     }
   ]
 }
