@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "a137e4c",
-      "subject": "asm-016: Phase 13 accepted by the user",
-      "date": "2026-12-28T20:26:22+01:00"
+      "sha": "8d5adf8",
+      "subject": "asm-030: Phase 13 accepted by the user",
+      "date": "2026-12-30T01:36:47+01:00"
     },
     {
-      "sha": "7481e6d",
-      "subject": "Merge wait-hold: nobody in a junction drives into whom they wait for (asm-016 Phase 13)",
-      "date": "2026-12-28T20:26:10+01:00"
+      "sha": "5fd150c",
+      "subject": "Merge go-first: drivers let a tram go, and the main road gets its turn (asm-030 Phase 13)",
+      "date": "2026-12-30T01:36:34+01:00"
     },
     {
-      "sha": "7661e71",
-      "subject": "asm-016: Phase 13 shipped: the record",
-      "date": "2026-12-28T18:47:50+01:00"
+      "sha": "9e9aa8c",
+      "subject": "Merge estimates: the agent tools say what a run needs by today's engine (asm-044 Phase 16)",
+      "date": "2026-12-30T01:08:18+01:00"
     }
   ]
 }
