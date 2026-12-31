@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "43df8ab",
-      "subject": "asm-016: Phase 14 accepted by the user",
-      "date": "2026-12-30T21:39:33+01:00"
+      "sha": "b19e954",
+      "subject": "Merge rail-b: people can ride trams, metro and trains, by their timetable (asm-054 Phase 12)",
+      "date": "2026-12-31T09:40:22+01:00"
     },
     {
-      "sha": "5fb82da",
-      "subject": "Merge gap-all: drivers wait at the line for a gap in the traffic (asm-016 Phase 14)",
-      "date": "2026-12-30T21:39:28+01:00"
+      "sha": "4a8e606",
+      "subject": "asm-054: Phase 12 shipped: the record, the status lines, asm-001 and asm-061 told",
+      "date": "2026-12-31T03:32:22+01:00"
     },
     {
-      "sha": "c53fca9",
-      "subject": "asm-016: Phase 14 shipped: the record",
-      "date": "2026-12-30T19:42:50+01:00"
+      "sha": "960a25b",
+      "subject": "asm-054: Phase 12, the rules, the manual and what changed: trams, metro and trains",
+      "date": "2026-12-31T02:24:00+01:00"
     }
   ]
 }
