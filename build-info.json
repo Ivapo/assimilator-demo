@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "b19e954",
-      "subject": "Merge rail-b: people can ride trams, metro and trains, by their timetable (asm-054 Phase 12)",
-      "date": "2026-12-31T09:40:22+01:00"
+      "sha": "78611fc",
+      "subject": "Merge split-points: a driver sees the light behind a split of the road (asm-062 Phase 1)",
+      "date": "2026-12-31T21:34:57+01:00"
     },
     {
-      "sha": "4a8e606",
-      "subject": "asm-054: Phase 12 shipped: the record, the status lines, asm-001 and asm-061 told",
-      "date": "2026-12-31T03:32:22+01:00"
+      "sha": "bb67815",
+      "subject": "rules, docs, specs: where lanes go on as one, the road is not one (asm-062 Phase 1)",
+      "date": "2026-12-31T19:49:41+01:00"
     },
     {
-      "sha": "960a25b",
-      "subject": "asm-054: Phase 12, the rules, the manual and what changed: trams, metro and trains",
-      "date": "2026-12-31T02:24:00+01:00"
+      "sha": "b41ef92",
+      "subject": "tests: the leader abreast is counted over three seeds (asm-062 Phase 1)",
+      "date": "2026-12-31T19:42:10+01:00"
     }
   ]
 }
