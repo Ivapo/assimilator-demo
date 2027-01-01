@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "78611fc",
-      "subject": "Merge split-points: a driver sees the light behind a split of the road (asm-062 Phase 1)",
-      "date": "2026-12-31T21:34:57+01:00"
+      "sha": "eb8e68c",
+      "subject": "Merge mode-choice-p8: a train, a metro or a tram can have its own ticket (asm-061 Phase 8)",
+      "date": "2027-01-01T04:33:29+01:00"
     },
     {
-      "sha": "bb67815",
-      "subject": "rules, docs, specs: where lanes go on as one, the road is not one (asm-062 Phase 1)",
-      "date": "2026-12-31T19:49:41+01:00"
+      "sha": "e61e0f9",
+      "subject": "asm-061 Phase 8 shipped: the record, the rules, the manual and the change log",
+      "date": "2027-01-01T01:32:23+01:00"
     },
     {
-      "sha": "b41ef92",
-      "subject": "tests: the leader abreast is counted over three seeds (asm-062 Phase 1)",
-      "date": "2026-12-31T19:42:10+01:00"
+      "sha": "81a2824",
+      "subject": "Say which kind of line the model has no price for; surface 0.46.0 (asm-061 Phase 8)",
+      "date": "2026-12-31T23:52:29+01:00"
     }
   ]
 }
