@@ -1,19 +1,19 @@
 {
   "commits": [
     {
-      "sha": "bf178f8",
-      "subject": "Merge city-trams: a city's trams, metro and trains come in with its buses (asm-055 Phase 7)",
-      "date": "2027-01-01T20:40:24+01:00"
+      "sha": "afaf345",
+      "subject": "Merge lines-map-b: the lines of a timetable on the map, and a big city's roads are drawn (asm-054 Phase 13)",
+      "date": "2027-01-02T10:39:20+01:00"
     },
     {
-      "sha": "03185b6",
-      "subject": "asm-055 Phase 7 shipped: the record, the status lines and the dated notes",
-      "date": "2027-01-01T14:35:17+01:00"
+      "sha": "c686346",
+      "subject": "asm-054: Phase 13 shipped: the user's check, the record, the status lines",
+      "date": "2027-01-02T10:34:16+01:00"
     },
     {
-      "sha": "e4dce40",
-      "subject": "asm-055 Phase 7: the rules, the manual, the change log and the project notes",
-      "date": "2027-01-01T13:36:00+01:00"
+      "sha": "124c681",
+      "subject": "asm-054 Phase 13: the record; built, waits for the user's check",
+      "date": "2027-01-02T03:03:34+01:00"
     }
   ]
 }
